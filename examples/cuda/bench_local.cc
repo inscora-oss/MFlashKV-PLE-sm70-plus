@@ -1,4 +1,4 @@
-#include "mflashkv/cuda.hpp"
+#include "mflashkv/io.hpp"
 #include <cuda_runtime.h>
 #include <chrono>
 #include <cstdio>
@@ -7,7 +7,6 @@
 #include <vector>
 
 using namespace mflashkv;
-using namespace mflashkv::cuda;
 
 static void ck(cudaError_t e, const char* msg) {
     if (e != cudaSuccess) {
